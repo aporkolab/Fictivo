@@ -14,13 +14,13 @@
   "private": true,
   "homepage": "https://fictivo.aporkolab.com",
   "dependencies": {
-    "@angular/common": "22.3.0",
-    "@angular/compiler": "22.3.0",
-    "@angular/core": "22.3.0",
-    "@angular/forms": "22.3.0",
-    "@angular/platform-browser": "22.3.0",
-    "@angular/platform-browser-dynamic": "22.3.0",
-    "@angular/router": "22.3.0",
+    "@angular/common": "22.3.2",
+    "@angular/compiler": "22.3.2",
+    "@angular/core": "22.3.2",
+    "@angular/forms": "22.3.2",
+    "@angular/platform-browser": "22.3.2",
+    "@angular/platform-browser-dynamic": "22.3.2",
+    "@angular/router": "22.3.2",
     "bootstrap": "^5.3.9",
     "rxjs": "~7.8.2",
     "serve": "^14.2.8",
@@ -30,9 +30,9 @@
   "devDependencies": {
     "@angular/build": "22.3.0",
     "@angular/cli": "22.3.0",
-    "@angular/compiler-cli": "22.3.0",
+    "@angular/compiler-cli": "22.3.2",
     "jsdom": "^31.0.1",
-    "typescript": "~6.0.3",
+    "typescript": "~7.0.2",
     "vitest": "^5.1.2"
   },
   "engines": {
